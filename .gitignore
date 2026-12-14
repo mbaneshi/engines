@@ -1,0 +1,6 @@
+.sid-identity
+.envrc
+.playwright-mcp/
+
+# branch-rules: per-issue worktrees
+.worktrees/
