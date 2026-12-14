@@ -43,6 +43,14 @@ Before going wide, `engines` goes deep on one symptom: **slack and shunt in the 
 
 Being publicly available is not the same as being licensed for reuse. This repository does **not** contain factory service manual content, copied parts-catalogue data, or third-party repair guides. Every fact in the specific layer must carry its source and its terms of use. See [docs/VISION.md § Data and rights](docs/VISION.md#data-and-rights).
 
+## Stack
+
+Rust (axum, SQLite, minijinja) and Svelte 5, shipped as one binary: the same stack as [Karbaft](https://github.com/mbaneshi/karbaft). engines is built as a karb-shaped module in its own repo. See [ADR 0001](docs/adr/0001-stack-karbaft-hybrid.md).
+
+## Licence
+
+Code: [AGPL-3.0](LICENSE). Knowledge content: [CC BY-SA 4.0](LICENSE-CONTENT.md). Content is written in Persian and English.
+
 ## Safety
 
 `engines` is for learning and for structured diagnosis. It is not a substitute for a qualified mechanic. Brakes, steering and anything load-bearing need a professional inspection — if a brake pedal feels softer or travels further than before, have it checked before driving.
