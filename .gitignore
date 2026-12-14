@@ -4,3 +4,4 @@
 
 # branch-rules: per-issue worktrees
 .worktrees/
+.claude-drafts/
